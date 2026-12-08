@@ -1,0 +1,6 @@
+
+customtkinter
+mysql-connector-python
+matplotlib
+pillow
+bcrypt

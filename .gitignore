@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Local Environment & User Preferences
+.env
+app_settings.json
+
+# Exports & Logs
+*.csv
+*.pdf
+*.log
